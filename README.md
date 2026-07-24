@@ -30,7 +30,7 @@ This project analyzes sales data using Microsoft Excel. An interactive dashboard
 
 ## 📂 Files
 - sales_performance_dashboard.xlsx
+- DASHBOARD.pdf
 - README.md
 
-## 📷 Dashboard Preview
-DASHBOARD.pdf
+
